@@ -9,22 +9,21 @@ namespace MyMvcApp.Controllers
         {
             var prof = new ProfileViewModel
             {
-                FullName = "Ok",
-                Course = "BS Computer Science",
-                Bio = "Okay lang.",
+                FullName = "Reign Allyson T. Lasco",
+                Course = "Bachelor of Science in Computer Science",
+                Bio = "I am a passionate software developer with a strong interest in web development and data science. I enjoy creating innovative solutions to complex problems and continuously learning new technologies.",
                 Portfolio = new List<PortfolioItem>
                 {
                     new()
                     {
-                        Title = "Idk What is This",
-                        Description = "Ayos lang",
-                        Url = "https://github.com/yourname/project",
-                        Tags = new() { "C#", "ASP.NET Core" }
+                        Title = "CS Calculator",
+                        Description = "I made a calculator using C# and .NET Core. It can perform basic arithmetic operations and has a user-friendly interface.",
+                        Tags = new() { "C#", ".NET Core" }
                     },
                     new()
                     {
-                        Title = "Woahhhhh",
-                        Description = "Wowww",
+                        Title = "Web Portfolio",
+                        Description = "A responsive web portfolio showcasing my projects and skills.",
                         Tags = new() { "JavaScript", "CSS" }
                     }
                 }
