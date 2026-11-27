@@ -1,0 +1,47 @@
+@model MyMvcApp.Models.ProfileViewModel
+@{
+    ViewData["Title"] = "Profile";
+}
+
+<div class="container py-5" style="max-width: 960px;">
+    <div class="card border-0 shadow-sm mb-5">
+        <div class="card-body p-4">
+            <h1 class="h4 fw-semibold mb-4">@ViewData["Title"]</h1>
+            <dl class="row mb-0">
+                <dt class="col-sm-3 text-secondary fw-normal">Full name</dt>
+                <dd class="col-sm-9">@Model.FullName</dd>
+
+                <dt class="col-sm-3 text-secondary fw-normal">Course</dt>
+                <dd class="col-sm-9">@Model.Course</dd>
+
+                <dt class="col-sm-3 text-secondary fw-normal">About</dt>
+                <dd class="col-sm-9 mb-0">@Model.Bio</dd>
+            </dl>
+        </div>
+    </div>
+
+    <h2 class="h5 fw-semibold mb-3">Portfolio</h2>
+    <div class="row g-4">
+        @foreach (var item in Model.Portfolio)
+        {
+            <div class="col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <h3 class="h6 fw-semibold">@item.Title</h3>
+                        <p class="text-secondary">@item.Description</p>
+                        @foreach (var tag in item.Tags)
+                        {
+                            <span class="badge bg-light text-dark border me-1">@tag</span>
+                        }
+                    </div>
+                    @if (!string.IsNullOrEmpty(item.Url))
+                    {
+                        <div class="card-footer bg-white border-0 px-4 pb-4 pt-0">
+                            <a href="@item.Url" target="_blank" rel="noopener">View project</a>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+</div>
