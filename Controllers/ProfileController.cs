@@ -9,7 +9,7 @@ namespace MyMvcApp.Controllers
         {
             var prof = new ProfileViewModel
             {
-                FullName = "Ok",
+                FullName = "JD",
                 Course = "BS Computer Science",
                 Bio = "Okay lang.",
                 Portfolio = new List<PortfolioItem>
