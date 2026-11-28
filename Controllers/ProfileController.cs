@@ -9,6 +9,9 @@ namespace MyMvcApp.Controllers
         {
             var prof = new ProfileViewModel
             {
+                FullName = "JD",
+                Course = "BS Computer Science",
+                Bio = "Okay lang.",
                 FullName = "Reign Allyson T. Lasco",
                 Course = "Bachelor of Science in Computer Science",
                 Bio = "I am a passionate software developer with a strong interest in web development and data science. I enjoy creating innovative solutions to complex problems and continuously learning new technologies.",
